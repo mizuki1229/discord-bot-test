@@ -1,0 +1,9 @@
+{
+  "name": "punipuni-server-bot",
+  "version": "1.0.0",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
